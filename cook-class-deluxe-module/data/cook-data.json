@@ -1,0 +1,140 @@
+{
+  "class": {
+    "name": "Cook",
+    "type": "class",
+    "img": "icons/tools/cooking/pot-steam-brown.webp",
+    "system": {
+      "identifier": "cook",
+      "description": {
+        "value": "A master of culinary magic who empowers allies with enchanted food."
+      },
+      "hitDice": "d8",
+      "saves": [
+        "dex",
+        "wis"
+      ],
+      "skills": {
+        "number": 3,
+        "choices": [
+          "ath",
+          "ins",
+          "sur",
+          "nat",
+          "prc",
+          "med"
+        ]
+      },
+      "armor": [
+        "light",
+        "medium"
+      ],
+      "weapons": [
+        "simple"
+      ],
+      "advancement": [
+        {
+          "type": "AbilityScoreImprovement",
+          "levels": [
+            4,
+            8,
+            12,
+            16,
+            19
+          ]
+        },
+        {
+          "type": "Subclass",
+          "level": 3
+        }
+      ]
+    }
+  },
+  "features": [
+    {
+      "name": "Cook's Bag",
+      "level": 1
+    },
+    {
+      "name": "Morsels",
+      "level": 1
+    },
+    {
+      "name": "Rotund Reflection",
+      "level": 2
+    },
+    {
+      "name": "Order Up",
+      "level": 5
+    },
+    {
+      "name": "Iron Stomach",
+      "level": 7
+    },
+    {
+      "name": "Soul of Food",
+      "level": 10
+    },
+    {
+      "name": "Fulfilling Meal",
+      "level": 14
+    },
+    {
+      "name": "Leftovers",
+      "level": 18
+    }
+  ],
+  "subclasses": {
+    "Sous Chef": [
+      3,
+      6,
+      10,
+      14,
+      18
+    ],
+    "Hash Slinger": [
+      3,
+      6,
+      10,
+      14,
+      18
+    ],
+    "Brewmeister": [
+      3,
+      6,
+      10,
+      14,
+      18
+    ],
+    "Mess Sergeant": [
+      3,
+      6,
+      10,
+      14,
+      18
+    ],
+    "Monster Masher": [
+      3,
+      6,
+      10,
+      14,
+      18
+    ]
+  },
+  "morsels": [
+    "Hard Bread",
+    "Invigorating Juices",
+    "Packed Protein",
+    "Braised Rabbit",
+    "Buttered Trout",
+    "Spider Eggs",
+    "Thickening Gruel",
+    "Chamomile Tea",
+    "Shreevy Leaves",
+    "Spectral Sprouts",
+    "Startouched Seeds",
+    "Sweet and Sour Beets",
+    "Boiled Dragon Tail",
+    "Hydra Tongue",
+    "Elemental Pie"
+  ]
+}
